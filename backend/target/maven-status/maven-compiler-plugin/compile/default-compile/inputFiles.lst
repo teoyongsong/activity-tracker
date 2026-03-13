@@ -1,0 +1,10 @@
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/dto/ActivityEntryRequest.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/dto/ActivityEntryResponse.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/repository/ActivityTypeRepository.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/config/DataInitializer.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/controller/ActivityController.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/service/ActivityService.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/ActivityTrackerApplication.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/repository/ActivityEntryRepository.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/model/ActivityEntry.java
+/home/teoyongsong/activity tracker/backend/src/main/java/com/teoyongsong/activitytracker/model/ActivityType.java
